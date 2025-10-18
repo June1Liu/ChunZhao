@@ -129,6 +129,12 @@
   <ItemGroup>
     <ClCompile Include="sorting.cpp" />
   </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\AlgoLib\AlgoLib.vcxproj">
+      <Project>{8F8B5B2E-1C4F-4A1E-9BB0-6A3D3F6D5E11}</Project>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
